@@ -15,11 +15,6 @@
   </p>
 </div>
 
-<div id="contact" align="left">
-  <h2>Let's Connect! ⚡</h2>
-  <p>
-    <a href="mailto:contact@staticcodes.dev">
-      <img src="https://img.shields.io/badge/My%20Email-contact@staticcodes.dev-blue" />
-    </a>
-  </p>
-</div>
+<a href="mailto:git@staticcodes.dev">
+    <img src="https://img.shields.io/badge/My%20Email-git@staticcodes.dev-black" />
+</a>
